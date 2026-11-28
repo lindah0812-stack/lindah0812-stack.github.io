@@ -3,7 +3,7 @@
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
-    <meta name="color-scheme" content="light dark" />
+    <meta name="color-scheme" content="light" />
     <link rel="icon" href="data:," />
     <title>かみさと食堂 グランドメニュー</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -26,23 +26,7 @@
         --line: #ddcfb4;
         --shadow: 0 10px 30px rgba(84, 58, 30, .12);
       }
-      @media (prefers-color-scheme: dark) {
-        :root {
-          --bg: #171310;
-          --bg-soft: #1e1813;
-          --surface: #241d16;
-          --ink: #f1e8d8;
-          --muted: #bfae97;
-          --accent: #e59a7c;
-          --accent-soft: #3d2a20;
-          --olive: #b3c184;
-          --olive-soft: #2c301d;
-          --price: #eda183;
-          --line: #453827;
-          --shadow: 0 10px 30px rgba(0, 0, 0, .45);
-        }
-      }
-      html { scroll-behavior: smooth; }
+      html { color-scheme: light; scroll-behavior: smooth; }
       body {
         margin: 0;
         background: var(--bg);
@@ -145,15 +129,6 @@
       .catnav a.c-otsumami { --tone: #4f7355; }
       .catnav a.c-drink { --tone: #2f6f6a; }
       .catnav a.c-dessert { --tone: #8c4a63; }
-      @media (prefers-color-scheme: dark) {
-        .catnav a.c-teishoku { --tone: #e59a7c; }
-        .catnav a.c-agemono { --tone: #e0b264; }
-        .catnav a.c-gohan { --tone: #b3c184; }
-        .catnav a.c-kushi { --tone: #e2a06b; }
-        .catnav a.c-otsumami { --tone: #9cc49d; }
-        .catnav a.c-drink { --tone: #8fc7c0; }
-        .catnav a.c-dessert { --tone: #e2a3bb; }
-      }
       @media (max-width: 560px) {
         .nav-toggle-hint { display: none; }
         .catnav-panel { padding: 14px 12px; }
